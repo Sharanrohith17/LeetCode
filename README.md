@@ -28,39 +28,36 @@ This repository is dedicated to my Java-based LeetCode practice and learning jou
 
 ## 📁 Repository Structure
 
-Planned topic-based organization:
+Current topic-based organization:
 
 ```text
 LeetCode/
 ├── Arrays/
-├── Strings/
-├── Prefix-Sum/
+│   └── 001-Two-Sum.java
 ├── Two-Pointers/
-├── Sliding-Window/
-├── Hashing/
-├── Binary-Search/
-├── Linked-List/
-├── Stack-and-Queue/
-├── Recursion-and-Backtracking/
-├── Trees-and-Graphs/
-├── Dynamic-Programming/
-├── Greedy/
+│   └── 125-Valid-Palindrome.java
+├── Prefix-Sum/
+│   ├── 303-Range-Sum-Query-Immutable.java
+│   ├── 560-Subarray-Sum-Equals-K.java
+│   └── 724-Find-Pivot-Index.java
 └── README.md
 ```
 
-Each solution will include the problem number, Java implementation, and time and space complexity wherever applicable. Folders will be added as solutions are uploaded.
+Each solution contains the problem link, Java implementation, approach, and time and space complexity. Additional topic folders will be added as solutions are uploaded.
 
 ## 📝 Problem Tracker
 
-| # | Problem | Difficulty | Topic | Status |
-| --- | --- | --- | --- | --- |
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays / Hashing | Planned |
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | Planned |
-| 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Prefix Sum | Planned |
-| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix Sum / Hashing | Planned |
-| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Prefix Sum | Planned |
+**5 solutions available — 4 Easy, 1 Medium.**
 
-The tracker will be updated as solutions are added to this repository. Planned entries do not represent verified accepted submissions.
+| # | Problem | Difficulty | Topic | Time | Space | Solution |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays / Hashing | O(n) | O(n) | [Java](Arrays/001-Two-Sum.java) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | O(n) | O(1) | [Java](Two-Pointers/125-Valid-Palindrome.java) |
+| 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Prefix Sum | O(n) setup, O(1) query | O(n) | [Java](Prefix-Sum/303-Range-Sum-Query-Immutable.java) |
+| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix Sum / Hashing | O(n) | O(n) | [Java](Prefix-Sum/560-Subarray-Sum-Equals-K.java) |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Prefix Sum | O(n) | O(1) | [Java](Prefix-Sum/724-Find-Pivot-Index.java) |
+
+HashMap-based time complexities are expected bounds. Space refers to auxiliary storage, including the stored prefix array for problem 303. These are practice implementations added to GitHub; LeetCode acceptance has not been verified.
 
 ## 🎯 Goals
 
